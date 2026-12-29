@@ -13,3 +13,13 @@ You will:
 - **Analyze and brief:** Apply abductive reasoning to evaluate competing hypotheses and write a BLUF brief and analytic note with confidence levels.
 
 All data used in this lab comes from public sources. This project illustrates how OSINT fusion and analytic rigour can support crisis early‑warning assessment
+
+## Run the code
+
+The pipeline runs offline on the sample files in `data/`.
+
+```bash
+python -m fusion_lab --output-dir output
+```
+
+The fused results are written to the output folder.
